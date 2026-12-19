@@ -22,7 +22,7 @@ Invoke when the traveller has a target flight in mind. To browse earlier or late
 5. Get explicit confirmation to proceed at the quoted price.
 6. Rebook via the [customer.flight.rebook tool].
 7. If a fare difference is owed, collect it via the [take-phone-payment procedure] on a voice call, or send a payment link on messaging.
-8. Send the updated itinerary via the [twilio.apis.messages_create tool].
+8. Send the updated itinerary via the [customer.twilio-mcp.messages_create tool].
 
 ## Edge cases
 

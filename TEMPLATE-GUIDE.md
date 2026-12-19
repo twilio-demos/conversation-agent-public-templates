@@ -33,13 +33,13 @@ Reference tools as prose in square brackets. Two namespaces:
 
 | Prefix | Who provides it | Bind on fork? | Examples |
 |---|---|---|---|
-| `twilio.*` | Twilio platform (via twilio-mcp) | No — Twilio-side | `[twilio.apis.verify_send tool]`, `[twilio.apis.messages_create tool]`, `[twilio.apis.lookups_fetch tool]`, `[twilio.apis.agent_pay_start tool]` |
+| `customer.twilio-mcp.*` | Twilio platform tools (third-party MCP entry running `@gtmi/twilio-gtmi-mcp`, uses the account's Twilio credentials) | No — Twilio-side | `[customer.twilio-mcp.verify_send tool]`, `[customer.twilio-mcp.messages_create tool]`, `[customer.twilio-mcp.lookups_fetch tool]`, `[customer.twilio-mcp.agent_pay_start tool]` |
 | `customer.*` | The customer's own systems (MCP tunnel) | Yes — after fork | `[customer.appointments.book tool]`, `[customer.shipping.track tool]` |
 
 Label form: `[<namespace>.<service>.<verb> tool]`. The Twilio platform side is always the fixed
-3-segment **`twilio.apis.<tool>`** — `twilio` (author attestation) + `apis` (the MCP server name) +
-the real twilio-mcp tool name (see the twilio-mcp README's Tools table). Don't drop the `apis`
-segment, and don't invent `twilio.<tool>` — the runtime won't resolve it.
+3-segment **`customer.twilio-mcp.<tool>`** — `customer` (connector slug) + `twilio-mcp` (the MCP entry
+name) + the real `@gtmi/twilio-gtmi-mcp` tool name (see its README's Tools table). Don't drop the
+`twilio-mcp` segment, and don't invent `twilio.<tool>` — the runtime won't resolve it.
 
 Templates stay abstract — do **not** write `{{ tool: }}` tokens or a `references[]` array. Those
 are produced inside the app after fork, when the customer binds each label to a live connector via

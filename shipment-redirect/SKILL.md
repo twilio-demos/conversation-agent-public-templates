@@ -21,7 +21,7 @@ Invoke when the customer asks to: change the delivery address, redirect, hold at
 4. Collect the new address or pickup location.
 5. Confirm the new destination back to the customer before writing.
 6. Submit the redirect via the [customer.shipping.redirect tool].
-7. Send confirmation of the new destination via the [twilio.apis.messages_create tool].
+7. Send confirmation of the new destination via the [customer.twilio-mcp.messages_create tool].
 
 ## Edge cases
 

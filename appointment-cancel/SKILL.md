@@ -21,7 +21,7 @@ Invoke when the customer asks to: cancel, drop, or call off an appointment. Pref
 4. If they still want to cancel, capture the reason from the standard list: no longer needed, found another provider, timing, cost, other.
 5. Check the cancellation policy (notice window, fees). If a fee applies, disclose it and get explicit confirmation to proceed — and verify the caller first via the [verify-step-up procedure] if a fee or refund is involved.
 6. Cancel the booking via the [customer.appointments.cancel tool].
-7. Send a cancellation confirmation SMS via the [twilio.apis.messages_create tool].
+7. Send a cancellation confirmation SMS via the [customer.twilio-mcp.messages_create tool].
 8. Notify the assigned agent or technician via internal message.
 
 ## Edge cases

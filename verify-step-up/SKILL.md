@@ -17,12 +17,12 @@ Invoke before any account-specific or irreversible action: payments, refunds, ca
 
 ## Procedure
 
-1. Read the caller's phone number from the active conversation. Validate it and get its E.164 form via the [twilio.apis.lookups_fetch tool]; if it comes back invalid, don't attempt a send — confirm the number with the caller or escalate.
-2. Send a passcode to that number via the [twilio.apis.verify_send tool] with `channel: sms` (or `channel: call` if the caller is on a line that cannot receive SMS).
+1. Read the caller's phone number from the active conversation. Validate it and get its E.164 form via the [customer.twilio-mcp.lookups_fetch tool]; if it comes back invalid, don't attempt a send — confirm the number with the caller or escalate.
+2. Send a passcode to that number via the [customer.twilio-mcp.verify_send tool] with `channel: sms` (or `channel: call` if the caller is on a line that cannot receive SMS).
 3. Ask the caller to read back the code they received.
-4. Validate the code via the [twilio.apis.verify_check tool].
+4. Validate the code via the [customer.twilio-mcp.verify_check tool].
 5. On `valid: true`, tell the caller they're verified and continue with the action they came for (the procedure that requested step-up resumes).
-6. On `valid: false`, allow one retry — re-check the newly spoken code; only re-send via the [twilio.apis.verify_send tool] if the code has expired. After a second failure, escalate via the [escalate-to-supervisor procedure].
+6. On `valid: false`, allow one retry — re-check the newly spoken code; only re-send via the [customer.twilio-mcp.verify_send tool] if the code has expired. After a second failure, escalate via the [escalate-to-supervisor procedure].
 
 ## Edge cases
 
