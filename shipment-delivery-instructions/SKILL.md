@@ -19,7 +19,7 @@ Invoke when the customer asks to: leave in a safe place, leave with a neighbour,
 2. Confirm the delivery address on file with the customer.
 3. Capture the instruction — safe place, neighbour, access code, or preferred time.
 4. Save it via the [customer.shipping.set_instructions tool].
-5. Confirm back what will happen and text a copy via the [twilio.apis.messages_create tool].
+5. Confirm back what will happen and text a copy via the [customer.twilio-mcp.messages_create tool].
 
 ## Edge cases
 

@@ -18,7 +18,7 @@ Invoke when the traveller asks about: their tier or status, miles/points balance
 1. Identify the member — ask for the frequent-flyer number, or look it up via the [customer.loyalty.get_status tool].
 2. Read the tier, points/miles balance, and progress to the next tier from the [customer.loyalty.get_status tool].
 3. Tell the traveller their status and balance in plain language.
-4. Offer to text a summary via the [twilio.apis.messages_create tool].
+4. Offer to text a summary via the [customer.twilio-mcp.messages_create tool].
 
 ## Edge cases
 

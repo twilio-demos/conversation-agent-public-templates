@@ -18,7 +18,7 @@ Invoke when the customer asks: where's my order, track my package, delivery stat
 1. Identify the shipment — ask for the order or tracking number, or look it up by phone via the [customer.shipping.track tool].
 2. Read the current status and expected delivery date from the [customer.shipping.track tool].
 3. Tell the customer the status and ETA in plain language.
-4. Offer to text the tracking link via the [twilio.apis.messages_create tool].
+4. Offer to text the tracking link via the [customer.twilio-mcp.messages_create tool].
 5. If the shipment shows an exception or is past its ETA, hand to the [shipment-delay procedure].
 
 ## Edge cases

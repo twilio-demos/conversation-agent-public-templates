@@ -19,7 +19,7 @@ Invoke when the customer reports a package is late or stuck, or when the [shipme
 2. Acknowledge the delay and apologise plainly.
 3. Give the revised ETA if one is available. If none is available, say when you'll have an update — don't invent a date.
 4. Log the delay contact via the [customer.shipping.log_delay tool].
-5. Offer to text status updates via the [twilio.apis.messages_create tool].
+5. Offer to text status updates via the [customer.twilio-mcp.messages_create tool].
 6. If the customer wants a refund or replacement, escalate via the [escalate-to-supervisor procedure].
 
 ## Edge cases

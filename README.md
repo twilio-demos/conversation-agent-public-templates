@@ -55,8 +55,8 @@ New here? Read **[TEMPLATE-GUIDE.md](TEMPLATE-GUIDE.md)** — it covers the `SKI
 
 1. Read [TEMPLATE-GUIDE.md](TEMPLATE-GUIDE.md).
 2. Add a directory named for your slug, containing one `SKILL.md`.
-3. Use `twilio.*` labels for Twilio platform tools (real twilio-mcp names) and `customer.*` for
-   systems the forker binds.
+3. Use `customer.twilio-mcp.*` labels for Twilio platform tools (real `@gtmi/twilio-gtmi-mcp` names) and
+   other `customer.*` labels for systems the forker binds.
 4. Name a failure path (usually `[escalate-to-supervisor procedure]`) and gate sensitive actions
    behind `[verify-step-up procedure]`.
 5. Open a PR.

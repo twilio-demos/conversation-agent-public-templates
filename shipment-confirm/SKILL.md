@@ -19,7 +19,7 @@ Invoke when the customer wants to confirm receipt, or asks "did my order arrive"
 2. Read back the delivery status — where and when it was left.
 3. Ask the customer to confirm they received it.
 4. On confirmation, record it via the [customer.shipping.confirm_receipt tool].
-5. Send a confirmation via the [twilio.apis.messages_create tool].
+5. Send a confirmation via the [customer.twilio-mcp.messages_create tool].
 
 ## Edge cases
 

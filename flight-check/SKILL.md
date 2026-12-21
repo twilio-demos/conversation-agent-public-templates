@@ -18,7 +18,7 @@ Invoke when the traveller asks: is my flight on time, what gate, departure or ar
 1. Identify the booking — ask for the record locator (PNR), or look it up via the [customer.pnr.lookup tool].
 2. Read the flight's current status via the [customer.flight.status tool] — departure and arrival times, gate, and any delay.
 3. Tell the traveller the status in plain language.
-4. Offer to text the gate and times via the [twilio.apis.messages_create tool].
+4. Offer to text the gate and times via the [customer.twilio-mcp.messages_create tool].
 5. If the flight is delayed or cancelled and they want to rebook, hand to the [flight-earlier-later procedure].
 
 ## Edge cases

@@ -19,7 +19,7 @@ Invoke when the customer asks to: reschedule, move, change time, push back, or b
 2. Ask the customer for their preferred new time. Offer 3 nearby slots if they are flexible.
 3. Validate the slot using the [customer.appointments.list_slots tool].
 4. Update the booking via the [customer.appointments.reschedule tool].
-5. Send a confirmation SMS to the customer with the new date and time via the [twilio.apis.messages_create tool].
+5. Send a confirmation SMS to the customer with the new date and time via the [customer.twilio-mcp.messages_create tool].
 6. Notify the assigned agent or technician via internal message.
 
 ## Edge cases

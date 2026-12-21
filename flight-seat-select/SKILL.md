@@ -20,7 +20,7 @@ Invoke when the traveller asks to pick a seat, change seats, or get extra legroo
 3. Read available seats via the [customer.flight.seatmap tool] and describe the options — window/aisle, extra legroom.
 4. If the chosen seat carries a fee, disclose it; for a paid seat, verify the caller via the [verify-step-up procedure], then collect payment via the [take-phone-payment procedure] on voice or a payment link on messaging.
 5. Assign the seat via the [customer.flight.assign_seat tool].
-6. Confirm and text the seat assignment via the [twilio.apis.messages_create tool].
+6. Confirm and text the seat assignment via the [customer.twilio-mcp.messages_create tool].
 
 ## Edge cases
 
